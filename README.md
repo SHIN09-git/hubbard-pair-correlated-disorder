@@ -21,6 +21,7 @@ The results concern the coefficient of the disorder strength squared. A zero sec
 | Complete paper, including proofs and checks (18 pages) | [`paper/manuscript.pdf`](paper/manuscript.pdf) |
 | Editable manuscript, bibliography and figures | [`paper/source/`](paper/source/) |
 | Plain-text abstract | [`paper/abstract.txt`](paper/abstract.txt) |
+| Lean proof of kernel positivity and the second-order closure criterion | [`lean/`](lean/README.md) |
 | Exact mapping from paper items to evidence and commands | [`reproducibility/PAPER_TO_FILES.md`](reproducibility/PAPER_TO_FILES.md) |
 | Frozen observations, configurations, seeds and scientific programs | [`reproducibility/`](reproducibility/) |
 | AI roles, human review scope and validation limits | [`reproducibility/AI_USE_AND_VALIDATION.md`](reproducibility/AI_USE_AND_VALIDATION.md) |
