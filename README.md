@@ -1,5 +1,15 @@
 # Hubbard-pair dissociation in a correlated lattice potential
 
+## Version and evidence map / 版本与证据导航
+
+| Which result? | Start here |
+| --- | --- |
+| 冻结预印本；按图表找对应脚本与命令 | [Paper-to-file reproduction map](reproducibility/PAPER_TO_FILES.md) |
+| 后续周期超晶格：严格首开放阶、指定初态与弱势时标 | [Irrational-frequency kinetic limit, fixed research snapshot](https://github.com/SHIN09-git/hubbard-pair-correlated-disorder/blob/21d11ea41285f235a5c57b2d20767893db6c3860/single-frequency-irrational-general-kinetics/README.md) |
+| 只核对读出量的有限有理混合、变换与单调性 | [Lean atomic-readout certificate, fixed research snapshot](https://github.com/SHIN09-git/hubbard-pair-correlated-disorder/blob/715d8fabcc4c36773ee893a2a4eec8a6d16533b4/lean-finite-readout-foundations/README.md) |
+
+The two research snapshots are separate from the frozen preprint. The weak-potential scaling statement is not a fixed-potential lifetime; the Lean certificate does not prove the analytic dynamics or sharp continuous quadrature bounds.
+
 **Second-order dissociation of a Hubbard bound pair in a common spatially correlated lattice potential**  
 **JIN HANZHE** — Independent Researcher, Chongqing, China  
 Research manuscript / preprint, 2026. This is not an accepted journal publication.
