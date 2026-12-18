@@ -1,0 +1,6 @@
+'HubbardReadout.pointwise_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HubbardReadout.pointwise_scaled_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HubbardReadout.projective_den_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HubbardReadout.one_atom_change_of_variable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HubbardReadout.population_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HubbardReadout.mixture_projective_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
