@@ -1,5 +1,7 @@
 # Hubbard-pair dissociation in a correlated lattice potential
 
+> **[Source release v1.0.1](https://github.com/SHIN09-git/hubbard-pair-correlated-disorder/releases/tag/v1.0.1) · Licensing only.** [MITNC-1.1](LICENSE) applies to the [listed original contributions](LICENSING.md). Earlier grants and research results are unchanged.
+
 ## Version and evidence map / 版本与证据导航
 
 | Which result? | Start here |
@@ -59,7 +61,7 @@ The original records specify Python 3.12.14, NumPy 2.3.5, SciPy 1.18.1 and Matpl
 
 For the research manuscript, cite JIN HANZHE (2026), *Second-order dissociation of a Hubbard bound pair in a common spatially correlated lattice potential*, Zenodo preprint, version 1.0, [10.5281/zenodo.23552352](https://doi.org/10.5281/zenodo.23552352). [`CITATION.cff`](CITATION.cff) supplies machine-readable author and version information. The data/code archive has its own identifier and should be cited separately: [10.5281/zenodo.23390681](https://doi.org/10.5281/zenodo.23390681).
 
-The manuscript and original repository materials are available under [CC BY 4.0](LICENSE.md). Third-party software dependencies retain their own licences.
+The paper and frozen reproducibility archive remain under [CC BY 4.0](LICENSE.md). See [licensing scope](LICENSING.md) for author-controlled Lean sources, guides and previous grants. Third-party dependencies retain their own licences.
 
 ## Authorship and AI disclosure
 
