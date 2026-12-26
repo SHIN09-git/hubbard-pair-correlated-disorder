@@ -1,3 +1,5 @@
+> **Previous grants and retained materials.** For this navigation branch, see [licensing scope](LICENSING.md) and [MITNC-1.1](LICENSE). The notice below preserves the [previous terms](https://github.com/SHIN09-git/hubbard-pair-correlated-disorder/blob/f73232046efe5975adb546d511bcbf72deb56c20/LICENSE.md) and credits.
+
 # Licence
 
 Copyright (c) 2026 JIN HANZHE.
