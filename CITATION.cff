@@ -11,7 +11,7 @@ version: 1.0.0
 date-released: "2026-10-22"
 url: "https://github.com/SHIN09-git/hubbard-pair-correlated-disorder"
 repository-code: "https://github.com/SHIN09-git/hubbard-pair-correlated-disorder"
-license: CC-BY-4.0
+license-url: "https://github.com/SHIN09-git/hubbard-pair-correlated-disorder/blob/research/higher-orders-20261216/LICENSING.md"
 preferred-citation:
   type: unpublished
   title: "Second-order dissociation of a Hubbard bound pair in a common spatially correlated lattice potential"

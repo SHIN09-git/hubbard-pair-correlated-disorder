@@ -49,7 +49,7 @@ The original records specify Python 3.12.14, NumPy 2.3.5, SciPy 1.18.1 and Matpl
 
 For the research manuscript, cite JIN HANZHE (2026), *Second-order dissociation of a Hubbard bound pair in a common spatially correlated lattice potential*, Zenodo preprint, version 1.0, [10.5281/zenodo.23552352](https://doi.org/10.5281/zenodo.23552352). [`CITATION.cff`](CITATION.cff) supplies machine-readable author and version information. The data/code archive has its own identifier and should be cited separately: [10.5281/zenodo.23390681](https://doi.org/10.5281/zenodo.23390681).
 
-The manuscript and original repository materials are available under [CC BY 4.0](LICENSE.md). Third-party software dependencies retain their own licences.
+This research branch offers the [specified original supplements, verification code and proofs](LICENSING.md) under [MITNC-1.1](LICENSE). The paper and frozen reproducibility archive retain [CC BY 4.0](LICENSE.md). Existing CC BY 4.0 grants, including those for earlier supplements, remain in place. Third-party dependencies retain their own licences.
 
 ## Authorship and AI disclosure
 
